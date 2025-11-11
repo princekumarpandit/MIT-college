@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MIT University </title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="container">
+            <nav class="nav">
+                <div class="logo">MIT University</div>
+                <ul class="nav-links">
+                    <li><a href="#overview">Overview</a></li>
+                    <li><a href="#courses">Courses</a></li>
+                    <li><a href="#placements">Placements</a></li>
+                    <li><a href="#facilities">Facilities</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="container">
+            <h1>Welcome to MIT University</h1>
+            <p>Shaping Tomorrow's Leaders Through Excellence in Education</p>
+            <div class="cta-buttons">
+                <button class="btn btn-primary" onclick="openFeeModal()">Check Course-wise Fees</button>
+                <button class="btn btn-secondary" onclick="openApplyModal()">Apply Now</button>
+                <button class="btn btn-secondary" onclick="downloadBrochure()">Download Brochure</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Overview Section -->
+    <section id="overview" class="section">
+        <div class="container">
+            <h2 class="section-title">University Overview</h2>
+            <div class="grid">
+                <div class="card">
+                    <h3> Academic Excellence</h3>
+                    <p>Ranked among top 50 private universities in India with NAAC A++ accreditation and NBA approved programs.</p>
+                </div>
+                <div class="card">
+                    <h3> Global Recognition</h3>
+                    <p>International collaborations with 100+ universities worldwide for exchange programs and research.</p>
+                </div>
+                <div class="card">
+                    <h3> Industry Connect</h3>
+                    <p>Strong partnerships with Fortune 500 companies ensuring excellent placement opportunities.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Stats Section -->
+    <section class="stats section">
+        <div class="container">
+            <h2 class="section-title">Our Achievements</h2>
+            <div class="stats-grid">
+                <div class="stat-item">
+                    <h3>15,000+</h3>
+                    <p>Students Enrolled</p>
+                </div>
+                <div class="stat-item">
+                    <h3>95%</h3>
+                    <p>Placement Rate</p>
+                </div>
+                <div class="stat-item">
+                    <h3>₹12 LPA</h3>
+                    <p>Average Package</p>
+                </div>
+                <div class="stat-item">
+                    <h3>500+</h3>
+                    <p>Recruiting Companies</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Courses Section -->
+    <section id="courses" class="section">
+        <div class="container">
+            <h2 class="section-title">Popular Courses</h2>
+            <div class="grid">
+                <div class="card">
+                    <h3>B.Tech</h3>
+                    <p><strong>Specializations:</strong> CSE, ECE, Mechanical, Civil, AI & ML</p>
+                    <p><strong>Duration:</strong> 4 Years</p>
+                    <p><strong>Fee Range:</strong> ₹2-3 Lakhs/year</p>
+                </div>
+                <div class="card">
+                    <h3>MBA</h3>
+                    <p><strong>Specializations:</strong> Finance, Marketing, HR, Operations</p>
+                    <p><strong>Duration:</strong> 2 Years</p>
+                    <p><strong>Fee Range:</strong> ₹3-4 Lakhs/year</p>
+                </div>
+                <div class="card">
+                    <h3>M.Tech</h3>
+                    <p><strong>Specializations:</strong> CSE, VLSI, Structural Engineering</p>
+                    <p><strong>Duration:</strong> 2 Years</p>
+                    <p><strong>Fee Range:</strong> ₹1.5-2.5 Lakhs/year</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Placements Section -->
+    <section id="placements" class="section" style="background: #f8f9fa;">
+        <div class="container">
+            <h2 class="section-title">Placement Highlights</h2>
+            <div class="grid">
+                <div class="card">
+                    <h3>Top Recruiters</h3>
+                    <p>Microsoft, Google, Amazon, TCS, Wipro, Infosys, Accenture, Deloitte, KPMG</p>
+                </div>
+                <div class="card">
+                    <h3>Highest Package</h3>
+                    <p>₹45 LPA offered to CSE graduate by top tech company</p>
+                </div>
+                <div class="card">
+                    <h3>International Placements</h3>
+                    <p>Students placed in USA, UK, Germany, Singapore with packages up to ₹60 LPA</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Facilities Section -->
+    <section id="facilities" class="section">
+        <div class="container">
+            <h2 class="section-title">World-Class Facilities</h2>
+            <div class="grid">
+                <div class="card">
+                    <h3> Infrastructure</h3>
+                    <p>Modern classrooms, state-of-the-art labs, library with 1 lakh+ books, Wi-Fi campus</p>
+                </div>
+                <div class="card">
+                    <h3>Accommodation</h3>
+                    <p>Separate hostels for boys and girls with 24/7 security, mess, and recreational facilities</p>
+                </div>
+                <div class="card">
+                    <h3> Sports</h3>
+                    <p>Cricket ground, football field, basketball court, gym, swimming pool, indoor games</p>
+                </div>
+                <div class="card">
+                    <h3>Extra-curricular</h3>
+                    <p>70+ clubs, annual tech fest, cultural fest, entrepreneurship cell, coding competitions</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Fee Modal -->
+    <div id="feeModal" class="modal">
+        <div class="modal-content">
+            <button class="close-modal" onclick="closeFeeModal()">&times;</button>
+            <h2>Course-wise Fee Structure</h2>
+            <table class="fee-table" id="feeTable">
+                <thead>
+                    <tr>
+                        <th>Course</th>
+                        <th>Duration</th>
+                        <th>Annual Fee</th>
+                        <th>Total Fee</th>
+                    </tr>
+                </thead>
+                <tbody id="feeTableBody">
+                    <tr><td colspan="4" style="text-align: center;">Loading...</td></tr>
+                </tbody>
+            </table>
+        </div>
+    </div>
+
+    <!-- Apply Modal -->
+    <div id="applyModal" class="modal">
+        <div class="modal-content">
+            <button class="close-modal" onclick="closeApplyModal()">&times;</button>
+            <h2>Apply to MIT University</h2>
+            
+            <div id="alertBox" class="alert"></div>
+            
+            <form id="leadForm">
+                <div class="form-group">
+                    <label for="fullName">Full Name *</label>
+                    <input type="text" id="fullName" name="fullName" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="email">Email *</label>
+                    <input type="email" id="email" name="email" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="phone">Phone Number (10 digits) *</label>
+                    <input type="tel" id="phone" name="phone"  required>
+                </div>
+
+                <div class="form-group">
+                    <label for="state">State *</label>
+                    <select id="state" name="state" required>
+                        <option value="">Select State</option>
+                        <option value="Andhra Pradesh">Andhra Pradesh</option>
+                        <option value="Bihar">Bihar</option>
+                        <option value="Delhi">Delhi</option>
+                        <option value="Gujarat">Gujarat</option>
+                        <option value="Karnataka">Karnataka</option>
+                        <option value="Kerala">Kerala</option>
+                        <option value="Maharashtra">Maharashtra</option>
+                        <option value="Tamil Nadu">Tamil Nadu</option>
+                        <option value="Uttar Pradesh">Uttar Pradesh</option>
+                        <option value="West Bengal">West Bengal</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label for="course">Course Interested *</label>
+                    <select id="course" name="course" required>
+                        <option value="">Select Course</option>
+                        <option value="B.Tech CSE">B.Tech CSE</option>
+                        <option value="B.Tech ECE">B.Tech ECE</option>
+                        <option value="B.Tech Mechanical">B.Tech Mechanical</option>
+                        <option value="MBA">MBA</option>
+                        <option value="M.Tech">M.Tech</option>
+                        <option value="BBA">BBA</option>
+                        <option value="BCA">BCA</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label for="intakeYear">Intake Year *</label>
+                    <select id="intakeYear" name="intakeYear" required>
+                        <option value="">Select Year</option>
+                        <option value="2025">2025</option>
+                        <option value="2026">2026</option>
+                    </select>
+                </div>
+
+                <div class="form-group checkbox-group">
+                    <input type="checkbox" id="consent" name="consent" required>
+                    <label for="consent">I agree to receive information and updates from MIT University *</label>
+                </div>
+
+                <button type="submit" class="btn btn-primary" style="width: 100%;">Submit Application</button>
+            </form>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2025 MIT University. All rights reserved.</p>
+            <p>Contact: admissions@mituniversity.edu.in | +91-9876543210</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
